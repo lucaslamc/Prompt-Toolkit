@@ -1,0 +1,19 @@
+[project]
+name = "prompt_toolkit_mini"
+version = "0.0.1"
+description = "Tiny prompt + utils for CLI scripts"
+authors = [{ name = "Lucas", email = "zxlabue5712@outlook.com" }]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+ptk = "ptk.cli:main"
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
