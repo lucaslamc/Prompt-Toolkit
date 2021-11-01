@@ -12,7 +12,7 @@ I often spin up tiny scripts that need the same bits: config loading, colored lo
 - Colorful logging with levels
 - File + YAML/JSON config loader
 - Small plugin system
-- CLI with subcommands
+- CLI with subcommands (init, ask)
 
 ## Status
 
@@ -21,4 +21,3 @@ WIP. Personal evening/weekend project. Contributions not expected.
 ## License
 
 MIT (tbd in a later commit)
-
