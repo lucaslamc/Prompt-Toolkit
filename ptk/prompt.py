@@ -20,4 +20,3 @@ def prompt(message: str, *, default: Optional[str] = None, validate: Optional[Ca
             return text
         except ValidationError:
             print("Invalid input. Please try again.")
-
