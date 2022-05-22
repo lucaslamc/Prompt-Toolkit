@@ -16,7 +16,7 @@ I often spin up tiny scripts that need the same bits: config loading, colored lo
 
 ## Status
 
-WIP. Personal evening/weekend project. Contributions not expected.
+WIP. Personal evening/weekend project; prioritizing simple, useful bits.
 
 ## License
 
