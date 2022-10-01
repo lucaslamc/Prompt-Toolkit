@@ -7,3 +7,6 @@ coverage
 .pytest_cache
 __pycache__
 AGENTS.md
+*.egg-info
+*.pyc
+build
