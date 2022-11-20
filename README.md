@@ -14,6 +14,13 @@ I often spin up tiny scripts that need the same bits: config loading, colored lo
 - Small plugin system
 - CLI with subcommands (init, ask)
 
+## Quickstart
+
+```
+pip install -e .
+ptk ask
+```
+
 ## Status
 
 WIP. Personal evening/weekend project; prioritizing simple, useful bits.
