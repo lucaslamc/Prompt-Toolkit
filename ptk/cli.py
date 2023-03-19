@@ -5,6 +5,7 @@ from pathlib import Path
 
 from .log import log
 from .prompt import prompt, ValidationError
+from .config import load as load_config
 
 
 def _is_nonempty(s: str) -> None:
@@ -23,7 +24,8 @@ def init_cmd(args: argparse.Namespace) -> int:
 def ask_cmd(_: argparse.Namespace) -> int:
     name = prompt("Project name:", validate=_is_nonempty)
     owner = prompt("Owner:", default="me")
-    log.info("ok", {"name": name, "owner": owner})
+    cfg = load_config(".ptk.env")
+    log.info("ok", {"name": name, "owner": owner, **cfg})
     return 0
 
 
@@ -44,4 +46,3 @@ def main(argv: list[str] | None = None) -> int:
 
 if __name__ == "__main__":  # pragma: no cover
     raise SystemExit(main())
-
